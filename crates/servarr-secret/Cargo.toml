@@ -1,0 +1,8 @@
+[package]
+name = "servarr-secret"
+description = "Shared MIT-licensed secret masking helpers for the Rust *arr applications"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true

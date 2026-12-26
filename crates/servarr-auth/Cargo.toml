@@ -1,0 +1,16 @@
+[package]
+name = "servarr-auth"
+description = "Shared MIT-licensed authentication primitives for the Rust *arr applications"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+
+[dependencies]
+argon2.workspace = true
+hex.workspace = true
+rand.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+time.workspace = true

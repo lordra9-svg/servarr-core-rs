@@ -1,0 +1,18 @@
+[workspace]
+resolver = "3"
+members = ["crates/servarr-auth", "crates/servarr-secret"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.88"
+repository = "https://github.com/lordra9-svg/servarr-core-rs"
+
+[workspace.dependencies]
+argon2 = "0.6"
+hex = "0.4"
+rand = "0.8"
+sha2 = "0.10"
+thiserror = "2"
+time = { version = "0.3", features = ["formatting"] }
