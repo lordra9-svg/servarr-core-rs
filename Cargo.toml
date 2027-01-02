@@ -12,7 +12,7 @@ repository = "https://github.com/lordra9-svg/servarr-core-rs"
 [workspace.dependencies]
 argon2 = "0.6"
 hex = "0.4"
-rand = "0.8"
+rand = "0.10"
 sha2 = "0.10"
 thiserror = "2"
 time = { version = "0.3", features = ["formatting"] }
