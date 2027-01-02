@@ -13,6 +13,6 @@ repository = "https://github.com/lordra9-svg/servarr-core-rs"
 argon2 = "0.6"
 hex = "0.4"
 rand = "0.10"
-sha2 = "0.10"
+sha2 = "0.11"
 thiserror = "2"
 time = { version = "0.3", features = ["formatting"] }
